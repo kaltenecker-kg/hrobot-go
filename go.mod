@@ -9,7 +9,7 @@ module github.com/kaltenecker-kg/hrobot-go/v2
 // bumping one.
 go 1.27
 
-require github.com/getkin/kin-openapi v0.153.0
+require github.com/getkin/kin-openapi v0.154.0
 
 require (
 	github.com/go-openapi/jsonpointer v1.0.3 // indirect
